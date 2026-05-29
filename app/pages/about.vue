@@ -24,6 +24,11 @@
         <h2>{{ t("about.sections.sponsorTitle") }}</h2>
         <p>{{ t("about.sections.sponsorCopy") }}</p>
       </article>
+      <article>
+        <h2>{{ t("about.sections.submitTitle") }}</h2>
+        <p>{{ t("about.sections.submitCopy") }}</p>
+        <NuxtLink class="text-link" to="/submit">{{ t("footer.suggestTool") }}</NuxtLink>
+      </article>
     </section>
   </div>
 </template>

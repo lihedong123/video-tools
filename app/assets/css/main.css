@@ -269,7 +269,7 @@ h1 {
 }
 
 .category-card h3,
-.tool-card h2,
+.tool-card h3,
 .guide-card h3 {
   margin: 0 0 8px;
   font-size: 20px;
@@ -304,6 +304,30 @@ h1 {
   gap: 12px;
 }
 
+.tool-card-context {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  border-left: 3px solid var(--accent);
+  background: var(--surface-soft);
+  padding: 10px 12px;
+}
+
+.tool-card-context p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.rank-badge {
+  flex: 0 0 auto;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #032d27;
+  padding: 2px 8px;
+  font-size: 13px;
+  font-weight: 900;
+}
+
 .chip-row {
   display: flex;
   flex-wrap: wrap;
@@ -321,9 +345,29 @@ h1 {
 }
 
 .text-link {
-  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
   color: var(--accent-dark);
   font-weight: 800;
+}
+
+.tool-card-actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.secondary-link {
+  color: var(--muted);
+}
+
+.secondary-link:hover,
+.text-link:hover {
+  color: var(--accent-dark);
+  text-decoration: underline;
 }
 
 .filter-panel {
@@ -409,6 +453,38 @@ textarea {
   margin-bottom: 16px;
 }
 
+.applied-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0 0 16px;
+}
+
+.applied-filters span {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.applied-filters button,
+.related-links a {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--accent-dark);
+  padding: 7px 10px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.applied-filters button:hover,
+.related-links a:hover {
+  border-color: var(--accent);
+  background: var(--surface-soft);
+}
+
 .empty-state {
   border: 1px dashed var(--line);
   border-radius: 8px;
@@ -463,6 +539,30 @@ textarea {
   gap: 18px;
 }
 
+.related-panel,
+.final-recommendation {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-start;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 22px;
+}
+
+.related-panel h2,
+.final-recommendation h2 {
+  margin: 0 0 8px;
+}
+
+.related-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
 .faq-list {
   display: grid;
   gap: 10px;
@@ -509,6 +609,23 @@ textarea {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
+}
+
+.form-confirmation {
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: #e8faf7;
+  padding: 16px;
+}
+
+.form-confirmation h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.form-confirmation p {
+  margin: 0;
+  color: var(--muted);
 }
 
 .site-footer {
@@ -619,9 +736,15 @@ textarea {
 
   .result-bar,
   .site-footer,
-  .tool-detail-hero {
+  .tool-detail-hero,
+  .related-panel,
+  .final-recommendation {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .related-links {
+    justify-content: flex-start;
   }
 
   .button {
