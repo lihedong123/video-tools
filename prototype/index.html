@@ -1,0 +1,1831 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Video Stack | Compare AI Video Generators, Editors and Alternatives</title>
+  <meta name="description" content="AI Video Stack helps creators compare AI video generators, editors, avatar tools, subtitle tools and alternatives by workflow, pricing and use case.">
+  <meta property="og:title" content="AI Video Stack">
+  <meta property="og:description" content="Compare AI video generators, editors, avatar tools, subtitle tools and alternatives in one focused directory.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#101820">
+  <style>
+    :root {
+      --ink: #111827;
+      --muted: #5b6472;
+      --line: #d9dee7;
+      --soft-line: #ebeff5;
+      --paper: #f5f7fb;
+      --panel: #ffffff;
+      --navy: #101820;
+      --navy-2: #182332;
+      --cyan: #2dd4bf;
+      --blue: #2563eb;
+      --amber: #f59e0b;
+      --green: #16a34a;
+      --danger: #dc2626;
+      --shadow: 0 18px 60px rgba(16, 24, 32, 0.12);
+      --radius: 8px;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Aptos", "Segoe UI", system-ui, sans-serif;
+      line-height: 1.55;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(16, 24, 32, 0.94);
+      color: #f8fafc;
+      backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      width: min(var(--max), calc(100% - 32px));
+      height: 68px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: 0;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(45, 212, 191, 0.46);
+      background: #0d9488;
+      color: #ecfeff;
+      border-radius: 7px;
+      font-size: 14px;
+      font-weight: 900;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+
+    .nav-links a {
+      padding: 9px 10px;
+      border-radius: 6px;
+    }
+
+    .nav-links a:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 38px;
+      padding: 0 14px;
+      border: 1px solid rgba(45, 212, 191, 0.5);
+      background: #14b8a6;
+      color: #06201e;
+      border-radius: 7px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lang-toggle {
+      min-height: 38px;
+      padding: 0 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 850;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .lang-toggle:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .hero {
+      color: #f8fafc;
+      background:
+        linear-gradient(135deg, rgba(45, 212, 191, 0.14), transparent 36%),
+        linear-gradient(180deg, var(--navy), #121c28 100%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-inner {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+      padding: 70px 0 64px;
+      display: grid;
+      grid-template-columns: minmax(0, 0.98fr) minmax(360px, 0.86fr);
+      gap: 44px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      padding: 6px 9px;
+      border: 1px solid rgba(45, 212, 191, 0.38);
+      border-radius: 999px;
+      background: rgba(20, 184, 166, 0.1);
+      color: #99f6e4;
+      font-size: 13px;
+      font-weight: 750;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      letter-spacing: 0;
+      line-height: 1.08;
+    }
+
+    h1 {
+      max-width: 680px;
+      margin-top: 18px;
+      font-size: clamp(42px, 4.8vw, 64px);
+      font-weight: 900;
+      line-height: 1.06;
+    }
+
+    .hero-copy {
+      max-width: 620px;
+      margin: 20px 0 0;
+      color: #d9e5f2;
+      font-size: 17px;
+      line-height: 1.72;
+    }
+
+    .search-panel {
+      max-width: 604px;
+      margin-top: 28px;
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      box-shadow: 0 18px 58px rgba(0, 0, 0, 0.28);
+    }
+
+    .search-panel input {
+      width: 100%;
+      min-height: 48px;
+      padding: 0 14px;
+      border: 0;
+      outline: 0;
+      background: #ffffff;
+      color: var(--ink);
+      border-radius: 6px;
+    }
+
+    .btn {
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0 16px;
+      border: 1px solid transparent;
+      border-radius: 7px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--cyan);
+      color: #06201e;
+      border-color: #5eead4;
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--navy);
+      border-color: #dbe4ef;
+    }
+
+    .btn-dark {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--navy);
+      border-color: var(--line);
+    }
+
+    .hero-actions {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .signal-board {
+      padding: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.09);
+      border-radius: var(--radius);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.34);
+    }
+
+    .signal-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .signal-header strong {
+      font-size: 15px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 8px;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.16);
+      color: #bbf7d0;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .metric-grid {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .metric {
+      min-height: 92px;
+      padding: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.07);
+      border-radius: 7px;
+    }
+
+    .metric b {
+      display: block;
+      color: #ffffff;
+      font-size: 26px;
+      line-height: 1;
+    }
+
+    .metric span {
+      display: block;
+      margin-top: 8px;
+      color: #cbd5e1;
+      font-size: 13px;
+    }
+
+    .index-preview {
+      margin-top: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 7px;
+      background: #f8fafc;
+      color: var(--ink);
+    }
+
+    .index-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--soft-line);
+      font-size: 13px;
+    }
+
+    .index-row:last-child {
+      border-bottom: 0;
+    }
+
+    .index-row em {
+      color: var(--muted);
+      font-style: normal;
+    }
+
+    section {
+      scroll-margin-top: 88px;
+    }
+
+    .section {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+      padding: 54px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 22px;
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      max-width: 760px;
+    }
+
+    .section-title p {
+      max-width: 720px;
+      margin: 10px 0 0;
+      color: var(--muted);
+    }
+
+    h2 {
+      font-size: clamp(28px, 3.4vw, 44px);
+      color: var(--ink);
+      font-weight: 900;
+    }
+
+    h3 {
+      font-size: 20px;
+      color: var(--ink);
+      font-weight: 850;
+    }
+
+    .grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .tools-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .tool-card,
+    .panel,
+    .category-card,
+    .collection-card {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: var(--radius);
+      box-shadow: 0 10px 36px rgba(16, 24, 32, 0.06);
+    }
+
+    .tool-card {
+      min-height: 268px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tool-card[hidden] {
+      display: none;
+    }
+
+    .tool-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      border-radius: 7px;
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 14px;
+    }
+
+    .tool-card p,
+    .category-card p,
+    .collection-card p,
+    .panel p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 26px;
+      padding: 0 8px;
+      border: 1px solid #d8e1ee;
+      background: #f8fafc;
+      color: #334155;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .tag.green {
+      border-color: #bbf7d0;
+      background: #f0fdf4;
+      color: #166534;
+    }
+
+    .tag.blue {
+      border-color: #bfdbfe;
+      background: #eff6ff;
+      color: #1d4ed8;
+    }
+
+    .tag.amber {
+      border-color: #fde68a;
+      background: #fffbeb;
+      color: #92400e;
+    }
+
+    .tool-actions {
+      margin-top: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .mini-btn {
+      min-height: 38px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 10px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .mini-btn.dark {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }
+
+    .category-grid {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .category-card,
+    .collection-card {
+      padding: 16px;
+    }
+
+    .category-card strong {
+      display: block;
+      margin-top: 12px;
+      font-size: 16px;
+    }
+
+    .category-icon {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 7px;
+      background: #ecfeff;
+      color: #0f766e;
+      font-weight: 900;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 18px;
+      align-items: start;
+    }
+
+    .panel {
+      padding: 20px;
+    }
+
+    .panel.dark {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: #223047;
+    }
+
+    .panel.dark h2,
+    .panel.dark h3 {
+      color: #ffffff;
+    }
+
+    .panel.dark p,
+    .panel.dark li {
+      color: #cbd5e1;
+    }
+
+    .spec-list {
+      display: grid;
+      gap: 10px;
+      margin: 16px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .spec-list li {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 12px;
+      padding: 10px 0;
+      border-top: 1px solid var(--soft-line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .panel.dark .spec-list li {
+      border-color: rgba(255, 255, 255, 0.12);
+    }
+
+    .spec-list b {
+      color: var(--ink);
+      font-size: 13px;
+    }
+
+    .panel.dark .spec-list b {
+      color: #ffffff;
+    }
+
+    .verdict {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .verdict-card {
+      padding: 14px;
+      border: 1px solid var(--soft-line);
+      border-radius: 7px;
+      background: #f8fafc;
+    }
+
+    .verdict-card strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+
+    .compare-tools {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .compare-tool-card {
+      padding: 14px;
+      border: 1px solid var(--soft-line);
+      border-radius: 7px;
+      background: #ffffff;
+    }
+
+    .compare-tool-card h3 {
+      margin-top: 10px;
+      font-size: 22px;
+    }
+
+    .compare-tool-card p {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .compare-actions {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .compare-followups {
+      margin-top: 18px;
+      padding: 16px;
+      border: 1px solid var(--soft-line);
+      border-radius: 7px;
+      background: #f8fafc;
+    }
+
+    .compare-followups h3 {
+      font-size: 20px;
+    }
+
+    .compare-followups p {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #ffffff;
+    }
+
+    table {
+      width: 100%;
+      min-width: 760px;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--soft-line);
+      text-align: left;
+      vertical-align: top;
+      font-size: 14px;
+    }
+
+    th {
+      background: #f8fafc;
+      color: #334155;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .collection-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .collection-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 210px;
+    }
+
+    .decision-strip {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .decision-item {
+      padding: 14px;
+      border: 1px solid var(--soft-line);
+      border-radius: 7px;
+      background: #ffffff;
+    }
+
+    .decision-item strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+
+    .decision-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .rank {
+      width: 32px;
+      height: 32px;
+      display: grid;
+      place-items: center;
+      border-radius: 7px;
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 900;
+    }
+
+    .submit-band {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .submit-band .section {
+      padding: 58px 0;
+    }
+
+    .submit-band h2 {
+      color: #ffffff;
+    }
+
+    .submit-band p {
+      color: #cbd5e1;
+    }
+
+    .form-shell {
+      display: grid;
+      gap: 10px;
+      padding: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius);
+    }
+
+    .form-shell label {
+      display: grid;
+      gap: 6px;
+      color: #e2e8f0;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .form-shell input,
+    .form-shell select,
+    .form-shell textarea {
+      width: 100%;
+      min-height: 42px;
+      padding: 10px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: #ffffff;
+      color: var(--ink);
+      border-radius: 6px;
+    }
+
+    .form-shell textarea {
+      min-height: 86px;
+      resize: vertical;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .footer {
+      padding: 28px 0;
+      border-top: 1px solid var(--line);
+      background: #ffffff;
+    }
+
+    .footer-inner {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .empty-state {
+      display: none;
+      padding: 18px;
+      border: 1px dashed var(--line);
+      background: #ffffff;
+      border-radius: var(--radius);
+      color: var(--muted);
+    }
+
+    .empty-state.show {
+      display: block;
+    }
+
+    @media (max-width: 980px) {
+      .hero-inner,
+      .split {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-inner {
+        align-items: start;
+      }
+
+      .tools-grid,
+      .collection-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .category-grid,
+      .about-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav {
+        width: min(100% - 20px, var(--max));
+        height: auto;
+        padding: 12px 0;
+      }
+
+      .brand {
+        min-width: 0;
+      }
+
+      .nav-cta {
+        padding: 0 10px;
+        font-size: 13px;
+      }
+
+      .nav-actions {
+        gap: 8px;
+      }
+
+      .lang-toggle {
+        padding: 0 10px;
+      }
+
+      .hero-inner,
+      .section,
+      .footer-inner {
+        width: min(100% - 20px, var(--max));
+      }
+
+      .hero-inner {
+        padding: 42px 0 48px;
+      }
+
+      h1 {
+        max-width: 100%;
+        font-size: 38px;
+      }
+
+      .hero-copy {
+        font-size: 16px;
+        line-height: 1.62;
+      }
+
+      .search-panel {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .search-panel .btn {
+        width: 100%;
+      }
+
+      .hero-actions,
+      .section-head {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .tools-grid,
+      .category-grid,
+      .collection-grid,
+      .about-grid,
+      .metric-grid,
+      .verdict,
+      .compare-tools,
+      .decision-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .tool-actions {
+        grid-template-columns: 1fr;
+      }
+
+      .spec-list li {
+        grid-template-columns: 1fr;
+        gap: 3px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="AI Video Stack home">
+        <span class="brand-mark">AV</span>
+        <span>AI Video Stack</span>
+      </a>
+      <div class="nav-links">
+        <a href="#tools" data-i18n="nav.tools">Tools</a>
+        <a href="#categories" data-i18n="nav.categories">Categories</a>
+        <a href="#alternatives" data-i18n="nav.alternatives">Alternatives</a>
+        <a href="#compare" data-i18n="nav.compare">Compare</a>
+        <a href="#best" data-i18n="nav.best">Best Tools</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+      </div>
+      <div class="nav-actions">
+        <button class="lang-toggle" type="button" id="langToggle" aria-label="Switch language">中文</button>
+        <a class="nav-cta" href="#submit" data-i18n="nav.submit">Submit Tool</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow" data-i18n="hero.eyebrow">Focused AI video tool directory</span>
+          <h1 id="hero-title" data-i18n="hero.title">Find the Right AI Video Tool for Your Creative Workflow</h1>
+          <p class="hero-copy" data-i18n="hero.copy">Find AI video generators, editors, avatar tools and subtitle tools by use case, pricing, watermark, commercial use and output quality.</p>
+
+          <div class="search-panel" role="search">
+            <input id="toolSearch" type="search" placeholder="Search AI video tools, use cases or categories..." aria-label="Search AI video tools" data-i18n-placeholder="search.placeholder">
+            <button class="btn btn-primary" type="button" id="searchButton" data-i18n="search.button">Filter tools</button>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tools" data-i18n="hero.primary">Explore AI Video Tools</a>
+            <a class="btn btn-secondary" href="#submit" data-i18n="hero.secondary">Submit a Tool</a>
+          </div>
+        </div>
+
+        <aside class="signal-board" aria-label="Directory coverage">
+          <div class="signal-header">
+            <strong data-i18n="status.title">Directory Coverage</strong>
+            <span class="status" data-i18n="status.badge">Curated for AI video workflows</span>
+          </div>
+          <div class="metric-grid">
+            <div class="metric">
+              <b>50+</b>
+              <span data-i18n="status.metricTools">AI video tools across core creator workflows</span>
+            </div>
+            <div class="metric">
+              <b>5</b>
+              <span data-i18n="status.metricCategories">core AI video categories for the first index</span>
+            </div>
+            <div class="metric">
+              <b>200+</b>
+              <span data-i18n="status.metricPages">tool profiles, alternatives, comparisons and collections</span>
+            </div>
+            <div class="metric">
+              <b>Compare</b>
+              <span data-i18n="status.metricSeo">side-by-side guidance before choosing a video tool</span>
+            </div>
+          </div>
+          <div class="index-preview">
+            <div class="index-row">
+              <span>/tools/runway</span>
+              <em>detail page</em>
+            </div>
+            <div class="index-row">
+              <span>/alternatives/pika</span>
+              <em>high-intent page</em>
+            </div>
+            <div class="index-row">
+              <span>/compare/runway-vs-pika</span>
+              <em>decision page</em>
+            </div>
+            <div class="index-row">
+              <span>/best/free-ai-video-generators</span>
+              <em>collection page</em>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="tools" class="section" aria-labelledby="tools-title">
+      <div class="section-head">
+        <div class="section-title">
+          <h2 id="tools-title" data-i18n="tools.title">Featured AI Video Tools</h2>
+          <p data-i18n="tools.copy">Start with widely searched AI video products and compare them by creator-relevant signals before visiting each website.</p>
+        </div>
+        <a class="btn btn-outline" href="#tool-detail" data-i18n="tools.detailPreview">View tool profile</a>
+      </div>
+      <div id="emptyState" class="empty-state" data-i18n="tools.empty">No tools match this search. Try "video", "avatar", "free" or "editor".</div>
+      <div class="grid tools-grid" id="toolsGrid">
+        <article class="tool-card" data-name="runway video editor text-to-video production paid">
+          <div class="tool-top">
+            <span class="logo">RW</span>
+            <div>
+              <h3>Runway</h3>
+              <p>AI video generation and editing platform for creators and production teams.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag blue">Text to video</span>
+            <span class="tag">Editor</span>
+            <span class="tag amber">Freemium</span>
+          </div>
+          <div class="tool-actions">
+            <a class="mini-btn dark" href="#tool-detail">View details</a>
+            <a class="mini-btn" href="#compare">Compare</a>
+          </div>
+        </article>
+
+        <article class="tool-card" data-name="pika video generator free creative social">
+          <div class="tool-top">
+            <span class="logo">PK</span>
+            <div>
+              <h3>Pika</h3>
+              <p>Fast creative AI video generation for short clips and social experiments.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag green">Free plan</span>
+            <span class="tag blue">Image to video</span>
+            <span class="tag">Social video</span>
+          </div>
+          <div class="tool-actions">
+            <a class="mini-btn dark" href="#tool-detail">View details</a>
+            <a class="mini-btn" href="#alternatives">Alternatives</a>
+          </div>
+        </article>
+
+        <article class="tool-card" data-name="sora ai video generator cinematic openai">
+          <div class="tool-top">
+            <span class="logo">SO</span>
+            <div>
+              <h3>Sora</h3>
+              <p>AI video model known for cinematic generation and prompt-driven scenes.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag blue">Text to video</span>
+            <span class="tag">Cinematic</span>
+            <span class="tag amber">Limited access</span>
+          </div>
+          <div class="tool-actions">
+            <a class="mini-btn dark" href="#tool-detail">View details</a>
+            <a class="mini-btn" href="#best">Best lists</a>
+          </div>
+        </article>
+
+        <article class="tool-card" data-name="kling ai video generator image-to-video realistic">
+          <div class="tool-top">
+            <span class="logo">KL</span>
+            <div>
+              <h3>Kling AI</h3>
+              <p>AI video generation tool for realistic motion, scenes and image animation.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag blue">Image to video</span>
+            <span class="tag">Realistic</span>
+            <span class="tag amber">Freemium</span>
+          </div>
+          <div class="tool-actions">
+            <a class="mini-btn dark" href="#tool-detail">View details</a>
+            <a class="mini-btn" href="#compare">Compare</a>
+          </div>
+        </article>
+
+        <article class="tool-card" data-name="hailuo ai video generator short video free">
+          <div class="tool-top">
+            <span class="logo">HL</span>
+            <div>
+              <h3>Hailuo AI</h3>
+              <p>Short-form AI video generation for fast creative testing and social clips.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag green">Free plan</span>
+            <span class="tag">Short clips</span>
+            <span class="tag blue">Text to video</span>
+          </div>
+          <div class="tool-actions">
+            <a class="mini-btn dark" href="#tool-detail">View details</a>
+            <a class="mini-btn" href="#best">Collections</a>
+          </div>
+        </article>
+
+        <article class="tool-card" data-name="veo ai video generator google cinematic">
+          <div class="tool-top">
+            <span class="logo">VO</span>
+            <div>
+              <h3>Veo</h3>
+              <p>Advanced AI video model for high-quality prompt-based video generation.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag blue">Prompt video</span>
+            <span class="tag">High quality</span>
+            <span class="tag amber">Limited access</span>
+          </div>
+          <div class="tool-actions">
+            <a class="mini-btn dark" href="#tool-detail">View details</a>
+            <a class="mini-btn" href="#compare">Compare</a>
+          </div>
+        </article>
+
+        <article class="tool-card" data-name="haiper ai video generator free social">
+          <div class="tool-top">
+            <span class="logo">HP</span>
+            <div>
+              <h3>Haiper</h3>
+              <p>Creator-friendly AI video generator for quick prompts and visual tests.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag green">Free plan</span>
+            <span class="tag">Creative testing</span>
+            <span class="tag blue">Text to video</span>
+          </div>
+          <div class="tool-actions">
+            <a class="mini-btn dark" href="#tool-detail">View details</a>
+            <a class="mini-btn" href="#alternatives">Alternatives</a>
+          </div>
+        </article>
+
+        <article class="tool-card" data-name="luma dream machine video generator image-to-video">
+          <div class="tool-top">
+            <span class="logo">LU</span>
+            <div>
+              <h3>Luma Dream Machine</h3>
+              <p>AI video generator for expressive motion, visual scenes and image animation.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag blue">Image to video</span>
+            <span class="tag">Motion</span>
+            <span class="tag amber">Freemium</span>
+          </div>
+          <div class="tool-actions">
+            <a class="mini-btn dark" href="#tool-detail">View details</a>
+            <a class="mini-btn" href="#compare">Compare</a>
+          </div>
+        </article>
+
+        <article class="tool-card" data-name="synthesia avatar video business training paid">
+          <div class="tool-top">
+            <span class="logo">SY</span>
+            <div>
+              <h3>Synthesia</h3>
+              <p>AI avatar video platform for business training, explainers and teams.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag">Avatar</span>
+            <span class="tag blue">Business video</span>
+            <span class="tag amber">Paid</span>
+          </div>
+          <div class="tool-actions">
+            <a class="mini-btn dark" href="#tool-detail">View details</a>
+            <a class="mini-btn" href="#best">Best lists</a>
+          </div>
+        </article>
+
+        <article class="tool-card" data-name="heygen avatar video translation marketing">
+          <div class="tool-top">
+            <span class="logo">HG</span>
+            <div>
+              <h3>HeyGen</h3>
+              <p>AI avatar and video translation tool for marketing and personalized videos.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag">Avatar</span>
+            <span class="tag blue">Translation</span>
+            <span class="tag amber">Freemium</span>
+          </div>
+          <div class="tool-actions">
+            <a class="mini-btn dark" href="#tool-detail">View details</a>
+            <a class="mini-btn" href="#alternatives">Alternatives</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="categories" class="section" aria-labelledby="categories-title">
+      <div class="section-head">
+        <div class="section-title">
+          <h2 id="categories-title" data-i18n="categories.title">Popular AI Video Categories</h2>
+          <p data-i18n="categories.copy">Browse tools by the job you need to finish: generation, editing, avatars, subtitles or short-form video production.</p>
+        </div>
+      </div>
+      <div class="grid category-grid">
+        <a class="category-card" href="#tools">
+          <span class="category-icon">01</span>
+          <strong>AI Video Generators</strong>
+          <p>Text-to-video, image-to-video and prompt-driven video tools.</p>
+          <div class="tags"><span class="tag blue">Runway</span><span class="tag">Pika</span></div>
+        </a>
+        <a class="category-card" href="#tools">
+          <span class="category-icon">02</span>
+          <strong>AI Video Editors</strong>
+          <p>Editing workflows, enhancement, cleanup and post-production tools.</p>
+          <div class="tags"><span class="tag blue">Editing</span><span class="tag">Cleanup</span></div>
+        </a>
+        <a class="category-card" href="#tools">
+          <span class="category-icon">03</span>
+          <strong>AI Avatar Tools</strong>
+          <p>Talking avatars, presenters, localization and business explainers.</p>
+          <div class="tags"><span class="tag amber">Teams</span><span class="tag">Localization</span></div>
+        </a>
+        <a class="category-card" href="#tools">
+          <span class="category-icon">04</span>
+          <strong>AI Subtitle Tools</strong>
+          <p>Captioning, translation, transcription and accessibility workflows.</p>
+          <div class="tags"><span class="tag green">Captions</span><span class="tag">Translation</span></div>
+        </a>
+        <a class="category-card" href="#tools">
+          <span class="category-icon">05</span>
+          <strong>AI Social Video Tools</strong>
+          <p>Short-form clips for YouTube Shorts, TikTok and product demos.</p>
+          <div class="tags"><span class="tag blue">Shorts</span><span class="tag">TikTok</span></div>
+        </a>
+      </div>
+
+      <div class="decision-strip" aria-label="Category decision helpers">
+        <article class="decision-item">
+          <strong>Start with the workflow</strong>
+          <p>Choose generators for new clips, editors for post-production, avatar tools for presenter-led videos and subtitle tools for localization.</p>
+        </article>
+        <article class="decision-item">
+          <strong>Check usage limits early</strong>
+          <p>Free plans, watermarks, export length and commercial terms affect whether a tool fits a real campaign or only a quick test.</p>
+        </article>
+        <article class="decision-item">
+          <strong>Move from category to comparison</strong>
+          <p>Each category should lead users toward tool profiles, alternatives and side-by-side choices instead of leaving them with a plain list.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tool-detail" class="section" aria-labelledby="detail-title">
+      <div class="split">
+        <div class="panel dark">
+          <span class="eyebrow" data-i18n="detail.eyebrow">Tool profile</span>
+          <h2 id="detail-title" data-i18n="detail.title">Runway Review, Pricing, Features and Alternatives</h2>
+          <p style="margin-top: 12px;" data-i18n="detail.copy">Runway is an AI video generation and editing platform for creators, marketing teams and production workflows.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#submit" data-i18n="detail.visit">Visit Website</a>
+            <a class="btn btn-secondary" href="#alternatives" data-i18n="detail.alternatives">View Alternatives</a>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3 data-i18n="detail.signals">Quick Signals</h3>
+          <ul class="spec-list">
+            <li><b>Best for</b><span>Creators, marketing teams, production editors</span></li>
+            <li><b>Free plan</b><span>Yes, with usage limits</span></li>
+            <li><b>Watermark</b><span>Depends on plan and export type</span></li>
+            <li><b>Commercial use</b><span>Available on paid workflows</span></li>
+            <li><b>Input types</b><span>Text, image and existing video</span></li>
+            <li><b>Output quality</b><span>High-quality exports for social and production use</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="verdict">
+        <div class="verdict-card">
+          <strong>Why users choose it</strong>
+          <p>Runway combines video generation with production-oriented editing tools, which makes it stronger than simple prompt-only generators.</p>
+        </div>
+        <div class="verdict-card">
+          <strong>Where alternatives matter</strong>
+          <p>Creators may compare Pika, Kling AI or Luma Dream Machine when they need easier entry, lower cost or different motion quality.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="alternatives" class="section" aria-labelledby="alternatives-title">
+      <div class="section-head">
+        <div class="section-title">
+          <h2 id="alternatives-title" data-i18n="alternatives.title">Best Runway Alternatives for AI Video Creation</h2>
+          <p data-i18n="alternatives.copy">Use this page when Runway feels too advanced, too expensive or not quite right for the type of video you want to make.</p>
+        </div>
+        <a class="btn btn-outline" href="#compare" data-i18n="alternatives.compare">Compare top picks</a>
+      </div>
+      <div class="table-wrap">
+        <table aria-label="Runway alternatives comparison">
+          <thead>
+            <tr>
+              <th>Alternative</th>
+              <th>Best for</th>
+              <th>Free plan</th>
+              <th>Watermark</th>
+              <th>Main difference</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Pika</strong></td>
+              <td>Fast creative experiments</td>
+              <td>Yes</td>
+              <td>Plan-dependent</td>
+              <td>Easier entry for short social clips</td>
+            </tr>
+            <tr>
+              <td><strong>Kling AI</strong></td>
+              <td>Realistic motion and scenes</td>
+              <td>Yes</td>
+              <td>Plan-dependent</td>
+              <td>Strong image-to-video motion quality</td>
+            </tr>
+            <tr>
+              <td><strong>Luma Dream Machine</strong></td>
+              <td>Expressive motion tests</td>
+              <td>Yes</td>
+              <td>Plan-dependent</td>
+              <td>Useful for stylized motion and image animation</td>
+            </tr>
+            <tr>
+              <td><strong>Haiper</strong></td>
+              <td>Free creative testing</td>
+              <td>Yes</td>
+              <td>Plan-dependent</td>
+              <td>Lightweight option for quick visual prompts</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="compare" class="section" aria-labelledby="compare-title">
+      <div class="section-head">
+        <div class="section-title">
+          <span class="eyebrow" data-i18n="compare.eyebrow">Side-by-side comparison</span>
+          <h2 id="compare-title" data-i18n="compare.title">Runway vs Pika: Which AI Video Tool Should You Use?</h2>
+          <p>Runway is better for production editing and team workflows. Pika is better for quick creative clips, fast experiments and a lighter learning curve.</p>
+        </div>
+      </div>
+
+      <div class="compare-tools">
+        <article class="compare-tool-card">
+          <span class="logo">RW</span>
+          <h3>Runway</h3>
+          <p>Best for creators and teams that need video generation, editing controls and production-ready workflows in one place.</p>
+          <div class="tags">
+            <span class="tag blue">Production workflow</span>
+            <span class="tag amber">Freemium</span>
+            <span class="tag">Text, image, video</span>
+          </div>
+          <div class="compare-actions">
+            <a class="mini-btn dark" href="#tool-detail">View Runway profile</a>
+            <a class="mini-btn" href="#alternatives">Runway alternatives</a>
+          </div>
+        </article>
+
+        <article class="compare-tool-card">
+          <span class="logo">PK</span>
+          <h3>Pika</h3>
+          <p>Best for creators who want fast AI video drafts, short social clips and a simpler way to test visual ideas.</p>
+          <div class="tags">
+            <span class="tag green">Free plan</span>
+            <span class="tag blue">Fast clips</span>
+            <span class="tag">Text, image</span>
+          </div>
+          <div class="compare-actions">
+            <a class="mini-btn dark" href="#tool-detail">View Pika profile</a>
+            <a class="mini-btn" href="#alternatives">Pika alternatives</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="verdict">
+        <div class="verdict-card">
+          <strong>Choose Runway if</strong>
+          <p>You need deeper editing, stronger workflow control and a tool that can support production or marketing teams.</p>
+        </div>
+        <div class="verdict-card">
+          <strong>Choose Pika if</strong>
+          <p>You want a faster entry point for short clips, creative tests and social video ideas before committing to a heavier workflow.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top: 18px;">
+        <table aria-label="Runway vs Pika comparison">
+          <thead>
+            <tr>
+              <th>Decision signal</th>
+              <th>Runway</th>
+              <th>Pika</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Best for</td>
+              <td>Production workflows, brand videos and team editing</td>
+              <td>Fast creative clips, social drafts and visual experiments</td>
+            </tr>
+            <tr>
+              <td>Input types</td>
+              <td>Text, image and existing video</td>
+              <td>Text and image prompts</td>
+            </tr>
+            <tr>
+              <td>Editing workflow</td>
+              <td>Stronger editing controls and more production features</td>
+              <td>Lighter workflow focused on quick generation</td>
+            </tr>
+            <tr>
+              <td>Output style</td>
+              <td>Better fit for polished creative and marketing assets</td>
+              <td>Better fit for short, playful and fast-moving clips</td>
+            </tr>
+            <tr>
+              <td>Free plan</td>
+              <td>Available with usage limits</td>
+              <td>Available with usage limits</td>
+            </tr>
+            <tr>
+              <td>Watermark</td>
+              <td>Depends on export type and plan</td>
+              <td>Depends on export type and plan</td>
+            </tr>
+            <tr>
+              <td>Commercial use</td>
+              <td>Better suited to paid production workflows</td>
+              <td>Check plan terms before using clips commercially</td>
+            </tr>
+            <tr>
+              <td>Learning curve</td>
+              <td>Moderate</td>
+              <td>Lower</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="compare-followups">
+        <h3>Which one should you choose?</h3>
+        <p>Pick Runway when editing depth, workflow control and production quality matter more than speed. Pick Pika when you need a simple way to test short video ideas quickly.</p>
+        <div class="compare-actions">
+          <a class="mini-btn dark" href="#alternatives">View Runway alternatives</a>
+          <a class="mini-btn" href="#best">Best free AI video generators</a>
+          <a class="mini-btn" href="#categories">Browse AI video categories</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="best" class="section" aria-labelledby="best-title">
+      <div class="section-head">
+        <div class="section-title">
+          <h2 id="best-title" data-i18n="best.title">Best AI Video Tool Collections</h2>
+          <p data-i18n="best.copy">Collection pages target long-tail searches such as best free AI video generators, tools for YouTube and AI avatar tools for product demos.</p>
+        </div>
+      </div>
+      <div class="grid collection-grid">
+        <article class="collection-card">
+          <span class="rank">1</span>
+          <h3>Best Free AI Video Generators</h3>
+          <p>For creators who need to test quality, watermark limits and prompt workflows before paying.</p>
+          <div class="tags">
+            <span class="tag green">Free plan</span>
+            <span class="tag">Watermark check</span>
+          </div>
+        </article>
+        <article class="collection-card">
+          <span class="rank">2</span>
+          <h3>AI Video Tools for YouTube</h3>
+          <p>For thumbnails, Shorts, explainer clips, captions and channel production workflows.</p>
+          <div class="tags">
+            <span class="tag blue">Creators</span>
+            <span class="tag">YouTube</span>
+          </div>
+        </article>
+        <article class="collection-card">
+          <span class="rank">3</span>
+          <h3>AI Avatar Video Tools</h3>
+          <p>For business explainers, training videos, presenter-led demos and localization.</p>
+          <div class="tags">
+            <span class="tag amber">B2B</span>
+            <span class="tag">Avatar</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="table-wrap" style="margin-top: 18px;">
+        <table aria-label="Best AI video collection criteria">
+          <thead>
+            <tr>
+              <th>Collection</th>
+              <th>Best starting tools</th>
+              <th>Selection focus</th>
+              <th>Good next step</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Best Free AI Video Generators</td>
+              <td>Pika, Haiper, Hailuo AI</td>
+              <td>Free credits, watermark behavior and how fast a creator can test a prompt.</td>
+              <td>Compare export limits before using clips in a public project.</td>
+            </tr>
+            <tr>
+              <td>AI Video Tools for YouTube</td>
+              <td>Runway, Kling AI, Luma Dream Machine</td>
+              <td>Short clips, product demos, explainers, captions and repeatable creator workflow.</td>
+              <td>Open the related tool profile and check input types.</td>
+            </tr>
+            <tr>
+              <td>AI Avatar Video Tools</td>
+              <td>Synthesia, HeyGen</td>
+              <td>Presenter quality, localization, business use cases and team-ready publishing.</td>
+              <td>Review commercial use terms before publishing brand videos.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="submit" class="submit-band" aria-labelledby="submit-title">
+      <div class="section split">
+        <div>
+          <span class="eyebrow" data-i18n="submit.eyebrow">Tool submission</span>
+          <h2 id="submit-title" data-i18n="submit.title">Submit Your AI Video Tool</h2>
+          <p style="margin-top: 12px;" data-i18n="submit.copy">Share your AI video product with creators, marketers and teams looking for better video workflows.</p>
+          <ul class="spec-list">
+            <li><b>Who should submit</b><span>AI video products for generators, editors, avatars, subtitles or social video workflows.</span></li>
+            <li><b>What we need</b><span>Tool name, website, contact email, category, pricing model and a short product description.</span></li>
+            <li><b>Review focus</b><span>We look for active products with clear use cases, public pricing signals and useful comparison details.</span></li>
+            <li><b>First version</b><span>The submission flow collects information for review and follow-up by email.</span></li>
+          </ul>
+        </div>
+        <form class="form-shell" aria-label="Tool submission form">
+          <label>
+            Tool name
+            <input type="text" placeholder="Example: Your AI Video Tool">
+          </label>
+          <label>
+            Website URL
+            <input type="url" placeholder="https://example.com">
+          </label>
+          <label>
+            Contact email
+            <input type="email" placeholder="founder@example.com">
+          </label>
+          <label>
+            Primary category
+            <select>
+              <option>AI Video Generator</option>
+              <option>AI Video Editor</option>
+              <option>AI Avatar Tool</option>
+              <option>AI Subtitle Tool</option>
+            </select>
+          </label>
+          <label>
+            Short description
+            <textarea placeholder="Describe the main video workflow, ideal users and what makes the tool different."></textarea>
+          </label>
+          <button class="btn btn-primary" type="button">Prepare tool review</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="section-head">
+        <div class="section-title">
+          <h2 id="about-title" data-i18n="about.title">About This AI Video Tools Directory</h2>
+          <p data-i18n="about.copy">AI Video Stack organizes AI video tools by workflow, pricing, capabilities and alternatives so creators can compare products faster.</p>
+        </div>
+      </div>
+      <div class="about-grid">
+        <article class="panel">
+          <h3>What we include</h3>
+          <p>AI video generators, editors, avatar tools, subtitle tools and social video workflow products.</p>
+        </article>
+        <article class="panel">
+          <h3>How tools are compared</h3>
+          <p>Each page highlights pricing, free plan, watermark, commercial use, inputs, outputs and best-fit use cases.</p>
+        </article>
+        <article class="panel">
+          <h3>How pages stay useful</h3>
+          <p>Tool profiles, alternatives, comparisons and collections should all answer a specific choice a creator is trying to make.</p>
+        </article>
+        <article class="panel">
+          <h3>For tool makers</h3>
+          <p>Developers can submit relevant AI video products for review when the product has a clear workflow and public website.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div data-i18n="footer.note">AI Video Stack. Focused directory for AI video tools and workflow comparison.</div>
+      <div class="footer-links">
+        <a href="#tools" data-i18n="nav.tools">Tools</a>
+        <a href="#categories" data-i18n="nav.categories">Categories</a>
+        <a href="#best" data-i18n="nav.best">Best Tools</a>
+        <a href="#submit" data-i18n="footer.submit">Submit</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const searchInput = document.querySelector("#toolSearch");
+    const searchButton = document.querySelector("#searchButton");
+    const cards = Array.from(document.querySelectorAll(".tool-card"));
+    const emptyState = document.querySelector("#emptyState");
+    const langToggle = document.querySelector("#langToggle");
+    const translations = {
+      en: {
+        "nav.tools": "Tools",
+        "nav.categories": "Categories",
+        "nav.alternatives": "Alternatives",
+        "nav.compare": "Compare",
+        "nav.best": "Best Tools",
+        "nav.about": "About",
+        "nav.submit": "Submit Tool",
+        "footer.submit": "Submit",
+        "footer.note": "AI Video Stack. Focused directory for AI video tools and workflow comparison.",
+        "hero.eyebrow": "Focused AI video tool directory",
+        "hero.title": "Find the Right AI Video Tool for Your Creative Workflow",
+        "hero.copy": "Find AI video generators, editors, avatar tools and subtitle tools by use case, pricing, watermark, commercial use and output quality.",
+        "hero.primary": "Explore AI Video Tools",
+        "hero.secondary": "Submit a Tool",
+        "search.placeholder": "Search AI video tools, use cases or categories...",
+        "search.button": "Filter tools",
+        "status.title": "Directory Coverage",
+        "status.badge": "Curated for AI video workflows",
+        "status.metricTools": "AI video tools across core creator workflows",
+        "status.metricCategories": "core AI video categories for the first index",
+        "status.metricPages": "tool profiles, alternatives, comparisons and collections",
+        "status.metricSeo": "side-by-side guidance before choosing a video tool",
+        "tools.title": "Featured AI Video Tools",
+        "tools.copy": "Start with widely searched AI video products and compare them by creator-relevant signals before visiting each website.",
+        "tools.detailPreview": "View tool profile",
+        "tools.empty": "No tools match this search. Try \"video\", \"avatar\", \"free\" or \"editor\".",
+        "categories.title": "Popular AI Video Categories",
+        "categories.copy": "Browse tools by the job you need to finish: generation, editing, avatars, subtitles or short-form video production.",
+        "detail.eyebrow": "Tool profile",
+        "detail.title": "Runway Review, Pricing, Features and Alternatives",
+        "detail.copy": "Runway is an AI video generation and editing platform for creators, marketing teams and production workflows.",
+        "detail.visit": "Visit Website",
+        "detail.alternatives": "View Alternatives",
+        "detail.signals": "Quick Signals",
+        "alternatives.title": "Best Runway Alternatives for AI Video Creation",
+        "alternatives.copy": "Use this page when Runway feels too advanced, too expensive or not quite right for the type of video you want to make.",
+        "alternatives.compare": "Compare top picks",
+        "compare.eyebrow": "Side-by-side comparison",
+        "compare.title": "Runway vs Pika: Which AI Video Tool Should You Use?",
+        "best.title": "Best AI Video Tool Collections",
+        "best.copy": "Collection pages target long-tail searches such as best free AI video generators, tools for YouTube and AI avatar tools for product demos.",
+        "submit.eyebrow": "Tool submission",
+        "submit.title": "Submit Your AI Video Tool",
+        "submit.copy": "Share your AI video product with creators, marketers and teams looking for better video workflows.",
+        "about.title": "About This AI Video Tools Directory",
+        "about.copy": "AI Video Stack organizes AI video tools by workflow, pricing, capabilities and alternatives so creators can compare products faster."
+      },
+      zh: {
+        "nav.tools": "工具",
+        "nav.categories": "分类",
+        "nav.alternatives": "替代品",
+        "nav.compare": "对比",
+        "nav.best": "榜单",
+        "nav.about": "关于",
+        "nav.submit": "提交工具",
+        "footer.submit": "提交",
+        "footer.note": "AI Video Stack。专注 AI 视频工具和创作流程对比的垂直目录。",
+        "hero.eyebrow": "专注 AI 视频工具的垂直目录",
+        "hero.title": "更适合你的视频创作工具",
+        "hero.copy": "按使用场景、价格、水印、商用授权和输出质量查找 AI 视频生成、编辑、数字人和字幕工具。",
+        "hero.primary": "浏览 AI 视频工具",
+        "hero.secondary": "提交工具",
+        "search.placeholder": "搜索 AI 视频工具、使用场景或分类...",
+        "search.button": "筛选工具",
+        "status.title": "目录覆盖范围",
+        "status.badge": "围绕 AI 视频创作流程整理",
+        "status.metricTools": "覆盖核心创作流程的 AI 视频工具",
+        "status.metricCategories": "核心 AI 视频分类",
+        "status.metricPages": "工具档案、替代品、对比和榜单页面",
+        "status.metricSeo": "在选择视频工具前查看并排对比建议",
+        "tools.title": "精选 AI 视频工具",
+        "tools.copy": "先从用户经常搜索的 AI 视频产品开始，按创作者关心的维度比较，再决定是否访问官网。",
+        "tools.detailPreview": "查看工具档案",
+        "tools.empty": "没有匹配的工具。可以试试“video”、“avatar”、“free”或“editor”。",
+        "categories.title": "热门 AI 视频分类",
+        "categories.copy": "按要完成的创作任务浏览工具：生成、编辑、数字人、字幕或短视频制作。",
+        "detail.eyebrow": "工具档案",
+        "detail.title": "Runway 评测、价格、功能和替代品",
+        "detail.copy": "Runway 是面向创作者、营销团队和视频生产流程的 AI 视频生成与编辑平台。",
+        "detail.visit": "访问官网",
+        "detail.alternatives": "查看替代品",
+        "detail.signals": "快速判断",
+        "alternatives.title": "适合 AI 视频创作的 Runway 替代品",
+        "alternatives.copy": "当你觉得 Runway 太复杂、成本不合适，或不完全适合当前视频任务时，可以从这里比较替代工具。",
+        "alternatives.compare": "比较推荐工具",
+        "compare.eyebrow": "并排对比",
+        "compare.title": "Runway vs Pika：应该选择哪个 AI 视频工具？",
+        "best.title": "AI 视频工具榜单集合",
+        "best.copy": "榜单页用于覆盖长尾搜索，例如免费 AI 视频生成器、YouTube 工具、产品演示数字人工具。",
+        "submit.eyebrow": "工具提交",
+        "submit.title": "提交你的 AI 视频工具",
+        "submit.copy": "把你的 AI 视频产品展示给正在寻找更好视频工作流的创作者、营销人员和团队。",
+        "about.title": "关于这个 AI 视频工具目录",
+        "about.copy": "AI Video Stack 按工作流、价格、能力和替代品组织 AI 视频工具，帮助创作者更快比较产品。"
+      }
+    };
+
+    function applyLanguage(lang) {
+      const dictionary = translations[lang];
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+      document.querySelectorAll("[data-i18n]").forEach((node) => {
+        const key = node.dataset.i18n;
+        if (dictionary[key]) {
+          node.textContent = dictionary[key];
+        }
+      });
+      document.querySelectorAll("[data-i18n-placeholder]").forEach((node) => {
+        const key = node.dataset.i18nPlaceholder;
+        if (dictionary[key]) {
+          node.setAttribute("placeholder", dictionary[key]);
+        }
+      });
+      langToggle.textContent = lang === "zh" ? "EN" : "中文";
+      langToggle.setAttribute("aria-label", lang === "zh" ? "Switch to English" : "切换到中文");
+      localStorage.setItem("ai-video-stack-language", lang);
+    }
+
+    function filterTools() {
+      const query = searchInput.value.trim().toLowerCase();
+      let visibleCount = 0;
+
+      cards.forEach((card) => {
+        const haystack = card.dataset.name || "";
+        const isVisible = !query || haystack.includes(query);
+        card.hidden = !isVisible;
+        if (isVisible) {
+          visibleCount += 1;
+        }
+      });
+
+      emptyState.classList.toggle("show", visibleCount === 0);
+    }
+
+    searchInput.addEventListener("input", filterTools);
+    searchButton.addEventListener("click", filterTools);
+    langToggle.addEventListener("click", () => {
+      const nextLang = document.documentElement.lang === "zh-CN" ? "en" : "zh";
+      applyLanguage(nextLang);
+    });
+
+    applyLanguage(localStorage.getItem("ai-video-stack-language") || "en");
+  </script>
+</body>
+</html>

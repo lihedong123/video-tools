@@ -1,0 +1,311 @@
+{
+  "brand": {
+    "name": "AI Video Stack"
+  },
+  "nav": {
+    "tools": "Tools",
+    "bestFree": "Best Lists",
+    "suggest": "Submit",
+    "about": "About",
+    "switchToChinese": "中文",
+    "switchToEnglish": "EN"
+  },
+  "common": {
+    "viewDetails": "View details",
+    "visitWebsite": "Visit website",
+    "updated": "Last updated {date}",
+    "toolsCount": "{count} tools"
+  },
+  "footer": {
+    "description": "Independent AI video tool comparisons for creators, marketers and teams.",
+    "allTools": "All tools",
+    "bestLists": "Best lists",
+    "suggestTool": "Suggest a tool",
+    "contentStandards": "Content standards"
+  },
+  "home": {
+    "eyebrow": "Focused AI video tool directory",
+    "title": "Find the Right AI Video Tool for Your Creative Workflow",
+    "intro": "Compare AI video generators, editors, avatar tools, subtitle tools and social video workflows by pricing, use case, watermark, commercial use and output quality.",
+    "primaryAction": "Explore AI video tools",
+    "secondaryAction": "Suggest a tool",
+    "panelLabel": "Quick comparison signals",
+    "panelTitle": "Compare by real workflow",
+    "panelItems": {
+      "plan": "Free plan and watermark limits",
+      "inputs": "Text, image, video and audio inputs",
+      "workflow": "Short clips, product demos, avatars and subtitles",
+      "usage": "Commercial use and output quality"
+    },
+    "categoryEyebrow": "Start with the problem",
+    "categoryTitle": "Popular AI video categories",
+    "guideTitle": "How to choose an AI video tool",
+    "guideIntro": "Pick by the job you need done, then check whether the plan, watermark and input workflow match your publishing needs.",
+    "featuredEyebrow": "Featured tools",
+    "featuredTitle": "Good starting points",
+    "seoTitle": "AI Video Stack - Find the Right AI Video Tool",
+    "seoDescription": "Compare AI video tools by category, free plan, watermark, input type, commercial use, output quality and creative workflow."
+  },
+  "toolsPage": {
+    "eyebrow": "All tools",
+    "title": "AI Video Tools Directory",
+    "intro": "Filter 50 AI video tools by category, free access, input type and the workflow you actually need.",
+    "resetFilters": "Reset filters",
+    "appliedFilters": "Applied filters",
+    "emptyTitle": "No matching tools yet",
+    "emptyCopy": "Try removing one filter or searching for a broader workflow such as avatar, free, text to video or subtitles.",
+    "seoTitle": "AI Video Tools Directory - Compare 50 Tools",
+    "seoDescription": "Browse 50 AI video tools and filter by category, free plan, input type, use case, watermark and creator workflow."
+  },
+  "filters": {
+    "search": "Search",
+    "searchPlaceholder": "Search tool, use case or input...",
+    "category": "Category",
+    "allCategories": "All categories",
+    "freePlan": "Free plan",
+    "anyPlan": "Any plan",
+    "freeOrFreemium": "Free or freemium",
+    "paidOrLimited": "Paid or limited access",
+    "inputType": "Input type",
+    "anyInput": "Any input",
+    "useCase": "Use case",
+    "anyUseCase": "Any use case"
+  },
+  "toolDetail": {
+    "visitWebsite": "Visit website",
+    "bestFor": "Best for",
+    "notIdealFor": "Not ideal for",
+    "chooseThisIf": "Choose this if",
+    "considerAlternativesIf": "Consider alternatives if",
+    "checksTitle": "Pricing and publishing checks",
+    "freePlan": "Free plan",
+    "watermark": "Watermark",
+    "commercialUse": "Commercial use",
+    "inputTypes": "Input types",
+    "outputUseCases": "Output use cases",
+    "outputQuality": "Output quality",
+    "learningCurve": "Learning curve",
+    "prosCons": "Pros and cons",
+    "pros": "Pros",
+    "cons": "Cons",
+    "alternativesEyebrow": "Alternatives",
+    "alternativesTitle": "Tools to compare with {name}",
+    "alternativesLink": "See why users compare these alternatives"
+  },
+  "categoryPage": {
+    "eyebrow": "Category",
+    "guideTitle": "How to choose in this category",
+    "guideIntro": "Start with your publishing use case, then compare free access, input support, watermark limits and commercial terms.",
+    "toolsTitle": "Tools in {name}",
+    "faqTitle": "Common questions for this category"
+  },
+  "bestPage": {
+    "eyebrow": "Best list",
+    "rankingEyebrow": "Ranking basis",
+    "rankingTitle": "How this list is ranked",
+    "rankingIntro": "Tools are grouped by practical fit, not by a hidden score. The order considers ease of use, free access, watermark limits, output quality, commercial terms and matching use case.",
+    "guideTitle": "Choose by workflow before choosing by name",
+    "guideIntro": "A tool that is best for short clips may be weak for product demos or avatar videos, so compare the job first.",
+    "whyListed": "Why listed: {reason}",
+    "relatedTitle": "Keep comparing by workflow",
+    "relatedIntro": "Use the full directory or adjacent lists when your budget, input type or publishing channel is still unclear.",
+    "faqTitle": "Questions about this list"
+  },
+  "alternativesPage": {
+    "eyebrow": "Alternatives",
+    "title": "Best {name} Alternatives for AI Video Creation",
+    "intro": "Compare alternatives by the real reason users switch: price, ease of use, short-form output, avatar workflow, subtitles or image-to-video quality.",
+    "keepTitle": "Keep using {name} if",
+    "switchTitle": "Compare alternatives if",
+    "comparisonTitle": "Quick alternative comparison",
+    "comparisonIntro": "Use this table to compare {name} with nearby tools before switching workflows.",
+    "faqTitle": "Questions before switching tools",
+    "seoTitle": "Best {name} Alternatives by Use Case",
+    "seoDescription": "Compare {name} alternatives by price, ease of use, short clips, avatar video, image-to-video workflow and publishing needs.",
+    "reasonTitles": {
+      "cheaper": "Cheaper alternatives",
+      "easier": "Easier alternatives",
+      "useCase": "Better by use case"
+    },
+    "reasonCopies": {
+      "cheaper": "Compare {name} with lower-cost or free-plan tools when budget and watermark limits matter.",
+      "easier": "Look at simpler tools when {name} feels too advanced for a quick creator workflow.",
+      "useCase": "Choose alternatives by short clips, avatar videos, subtitles, product demos or image-to-video output."
+    }
+  },
+  "comparePage": {
+    "eyebrow": "Comparison",
+    "title": "{a} vs {b}: Which AI Video Tool Should You Use?",
+    "chooseIf": "Choose {name} if",
+    "tableEyebrow": "Decision table",
+    "tableTitle": "Compare the signals that affect publishing",
+    "finalTitle": "Final recommendation",
+    "finalCopy": "Choose {a} when {aReason} Choose {b} when {bReason}",
+    "relatedTitle": "Continue comparing",
+    "toolProfile": "{name} profile",
+    "alternativesFor": "{name} alternatives",
+    "bestFreeList": "Best free AI video generators",
+    "faqTitle": "Questions before choosing"
+  },
+  "comparisonTable": {
+    "signal": "Signal"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Content standards",
+    "intro": "AI Video Stack is built to help users compare AI video tools by real workflow, not by vague popularity.",
+    "sections": {
+      "includeTitle": "What we include",
+      "includeCopy": "We focus on tools that help with AI video generation, editing, avatar videos, subtitles, dubbing, localization, product demos and social video production.",
+      "compareTitle": "How tools are compared",
+      "compareCopy": "Each page looks at pricing model, free access, watermark behavior, commercial use, input types, output use cases, quality fit and learning curve.",
+      "updatesTitle": "How updates work",
+      "updatesCopy": "Tool pages show a visible updated date. Plan details can change, so publishing decisions should be checked against official tool terms.",
+      "sponsorTitle": "Sponsored placement",
+      "sponsorCopy": "Future sponsored placements will be clearly labeled so users can separate editorial comparison from paid visibility.",
+      "submitTitle": "Suggest a tool for review",
+      "submitCopy": "Use the submission page to share the public website, workflow and comparison reason. The page prepares the details needed for review."
+    },
+    "seoTitle": "About AI Video Stack Content Standards",
+    "seoDescription": "Learn how AI Video Stack includes, compares and updates AI video tool information."
+  },
+  "guide": {
+    "eyebrow": "Selection guide",
+    "cards": [
+      {
+        "title": "For short social clips",
+        "copy": "Start with tools that support fast prompt tests, simple exports and clear watermark limits."
+      },
+      {
+        "title": "For ads and product demos",
+        "copy": "Prioritize commercial use terms, editing control, brand-safe output and repeatable workflows."
+      },
+      {
+        "title": "For avatar videos",
+        "copy": "Compare presenter quality, localization, voice workflow and whether the style fits your brand."
+      },
+      {
+        "title": "For subtitles and translation",
+        "copy": "Check caption accuracy, export formats, language support and how well the tool handles existing videos."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "heading": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Are free AI video tools good enough for real projects?",
+        "answer": "Free plans are useful for testing quality and workflow, but watermark, export length and commercial terms should be checked before publishing."
+      },
+      {
+        "question": "Which AI video tool is easiest for beginners?",
+        "answer": "Prompt-first tools such as Pika, Haiper and Hailuo AI are easier starting points than deeper production suites."
+      },
+      {
+        "question": "Can I use AI-generated videos commercially?",
+        "answer": "Commercial use depends on each tool's current plan terms, so check the official terms before publishing brand or client work."
+      },
+      {
+        "question": "What should I compare before choosing a tool?",
+        "answer": "Compare input types, output quality, pricing, free plan limits, watermark behavior, commercial use and whether the tool fits your actual workflow."
+      }
+    ]
+  },
+  "catalog": {
+    "categories": {
+      "ai-video-generators": {
+        "name": "AI Video Generators",
+        "summary": "Text-to-video, image-to-video and prompt-based video generation tools for creators, marketers and teams.",
+        "tags": ["Text to video", "Image to video", "Prompt video"]
+      },
+      "ai-video-editors": {
+        "name": "AI Video Editors",
+        "summary": "AI-assisted editing, cleanup, repurposing and post-production tools for video workflows.",
+        "tags": ["Editing", "Repurpose", "Post production"]
+      },
+      "ai-avatar-video-tools": {
+        "name": "AI Avatar Video Tools",
+        "summary": "Avatar, presenter and localization video tools for training, sales, explainers and business content.",
+        "tags": ["Avatar", "Presenter", "Localization"]
+      },
+      "ai-subtitle-tools": {
+        "name": "AI Subtitle Tools",
+        "summary": "Subtitle, transcription and translation tools for making videos easier to publish and localize.",
+        "tags": ["Subtitles", "Translation", "Transcription"]
+      },
+      "ai-social-video-tools": {
+        "name": "AI Social Video Tools",
+        "summary": "Tools for short clips, social posts, repurposing, talking videos and fast video experiments.",
+        "tags": ["Short clips", "TikTok", "YouTube Shorts"]
+      }
+    },
+    "collections": {
+      "free-ai-video-generators": {
+        "title": "Best Free AI Video Generators for Creators",
+        "summary": "A starting list for creators who want to test AI video quality, watermark behavior and prompt workflows before paying.",
+        "criteria": ["Free access or free plan", "Useful output for short clips", "Clear input workflow", "Watermark and export limits are easy to compare"]
+      },
+      "ai-video-tools-for-youtube": {
+        "title": "Best AI Video Tools for YouTube",
+        "summary": "Tools for creators who need Shorts, long-form repurposing, captions, talking videos and polished channel assets.",
+        "criteria": ["Works for YouTube or Shorts", "Supports editing or clipping", "Helps with captions or repurposing", "Clear creator workflow"]
+      },
+      "ai-video-tools-for-product-demo": {
+        "title": "Best AI Video Tools for Product Demo",
+        "summary": "Tools for founders, marketers and product teams creating demos, explainers and launch videos.",
+        "criteria": ["Good for explaining a product", "Works for screen or presenter videos", "Supports repeatable editing", "Commercial terms can be checked"]
+      },
+      "ai-avatar-video-tools": {
+        "title": "Best AI Avatar Video Tools",
+        "summary": "Avatar and presenter tools for training, business explainers, localization and marketing videos.",
+        "criteria": ["Presenter quality", "Localization support", "Business use cases", "Commercial plan clarity"]
+      },
+      "ai-subtitle-dubbing-tools": {
+        "title": "Best AI Subtitle and Dubbing Tools",
+        "summary": "Tools for captions, dubbing, translation and localizing video content for more audiences.",
+        "criteria": ["Caption accuracy", "Translation workflow", "Export options", "Good fit for social or business videos"]
+      }
+    }
+  },
+  "submit": {
+    "eyebrow": "Submit a tool",
+    "title": "Submit Your AI Video Tool",
+    "intro": "Share the details needed to review an AI video tool for this directory. This page prepares a submission checklist so the tool can be compared against the same content standards.",
+    "toolName": "Tool name",
+    "toolNamePlaceholder": "Tool name",
+    "website": "Website",
+    "websitePlaceholder": "https://example.com",
+    "workflow": "Primary workflow",
+    "workflowPlaceholder": "Choose primary workflow",
+    "pricing": "Pricing or access model",
+    "pricingPlaceholder": "Free plan, freemium, paid plan or limited access",
+    "reason": "Why should creators compare it?",
+    "reasonPlaceholder": "Describe the real video workflow it helps with.",
+    "submitButton": "Create submission checklist",
+    "confirmationTitle": "Submission checklist ready",
+    "confirmationCopy": "Review the tool name, website, workflow, pricing and comparison reason before sharing it for review.",
+    "processTitle": "What happens next",
+    "processItems": {
+      "review": "Check whether the tool has enough public product, pricing and usage information.",
+      "compare": "Compare it against existing tools by workflow, input type, watermark and commercial use.",
+      "publish": "Add it only when the page can explain who it is best for and when alternatives make sense."
+    },
+    "lookForTitle": "What we look for",
+    "lookForItems": {
+      "workflow": "Clear video workflow and audience",
+      "pricing": "Visible pricing or access model",
+      "usage": "Watermark, commercial use or export details",
+      "evidence": "Enough public information to compare responsibly"
+    },
+    "workflowOptions": {
+      "generation": "AI video generation",
+      "editing": "AI video editing",
+      "avatar": "AI avatar video",
+      "subtitles": "Subtitles or dubbing",
+      "social": "Social video workflow"
+    },
+    "seoTitle": "Suggest an AI Video Tool",
+    "seoDescription": "Suggest an AI video tool for review in the AI Video Stack directory."
+  }
+}

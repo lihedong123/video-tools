@@ -1,0 +1,311 @@
+{
+  "brand": {
+    "name": "AI Video Stack"
+  },
+  "nav": {
+    "tools": "工具库",
+    "bestFree": "精选榜单",
+    "suggest": "提交工具",
+    "about": "关于",
+    "switchToChinese": "中文",
+    "switchToEnglish": "EN"
+  },
+  "common": {
+    "viewDetails": "查看详情",
+    "visitWebsite": "访问官网",
+    "updated": "更新于 {date}",
+    "toolsCount": "{count} 个工具"
+  },
+  "footer": {
+    "description": "为创作者、市场团队和内容团队提供独立的 AI 视频工具比较。",
+    "allTools": "全部工具",
+    "bestLists": "精选榜单",
+    "suggestTool": "推荐工具",
+    "contentStandards": "内容标准"
+  },
+  "home": {
+    "eyebrow": "AI 视频工具选择目录",
+    "title": "更适合你的视频创作工具",
+    "intro": "按价格、免费额度、水印、商用授权、输入类型和真实创作场景，快速比较 AI 视频生成、剪辑、数字人、字幕和短视频工具。",
+    "primaryAction": "查看 AI 视频工具",
+    "secondaryAction": "推荐工具",
+    "panelLabel": "快速比较维度",
+    "panelTitle": "按真实工作流比较",
+    "panelItems": {
+      "plan": "免费额度和水印限制",
+      "inputs": "文本、图片、视频和音频输入",
+      "workflow": "短视频、产品演示、数字人和字幕",
+      "usage": "商用授权和输出质量"
+    },
+    "categoryEyebrow": "先看你要解决什么问题",
+    "categoryTitle": "常用 AI 视频工具分类",
+    "guideTitle": "如何选择 AI 视频工具",
+    "guideIntro": "先按要完成的任务选择，再检查价格、水印、输入方式和发布需求是否匹配。",
+    "featuredEyebrow": "推荐起点",
+    "featuredTitle": "适合先比较的工具",
+    "seoTitle": "AI Video Stack - 更适合你的视频创作工具",
+    "seoDescription": "按分类、免费计划、水印、输入类型、商用授权、输出质量和创作工作流比较 AI 视频工具。"
+  },
+  "toolsPage": {
+    "eyebrow": "全部工具",
+    "title": "AI 视频工具库",
+    "intro": "按分类、免费额度、输入类型和真实创作场景筛选 50 个 AI 视频工具。",
+    "resetFilters": "重置筛选",
+    "appliedFilters": "已选筛选",
+    "emptyTitle": "暂时没有匹配的工具",
+    "emptyCopy": "可以减少一个筛选条件，或搜索数字人、免费、文本生成视频、字幕等更宽的场景。",
+    "seoTitle": "AI 视频工具库 - 比较 50 个工具",
+    "seoDescription": "浏览 50 个 AI 视频工具，并按分类、免费计划、输入类型、使用场景、水印和创作者工作流筛选。"
+  },
+  "filters": {
+    "search": "搜索",
+    "searchPlaceholder": "搜索工具、使用场景或输入类型...",
+    "category": "分类",
+    "allCategories": "全部分类",
+    "freePlan": "免费计划",
+    "anyPlan": "不限计划",
+    "freeOrFreemium": "免费或 Freemium",
+    "paidOrLimited": "付费或受限访问",
+    "inputType": "输入类型",
+    "anyInput": "不限输入",
+    "useCase": "使用场景",
+    "anyUseCase": "不限场景"
+  },
+  "toolDetail": {
+    "visitWebsite": "访问官网",
+    "bestFor": "适合谁",
+    "notIdealFor": "不太适合谁",
+    "chooseThisIf": "这些情况可以选它",
+    "considerAlternativesIf": "这些情况建议比较替代品",
+    "checksTitle": "价格和发布前检查",
+    "freePlan": "免费计划",
+    "watermark": "水印",
+    "commercialUse": "商用授权",
+    "inputTypes": "输入类型",
+    "outputUseCases": "输出场景",
+    "outputQuality": "输出质量",
+    "learningCurve": "上手难度",
+    "prosCons": "优点和限制",
+    "pros": "优点",
+    "cons": "限制",
+    "alternativesEyebrow": "替代品",
+    "alternativesTitle": "可与 {name} 对比的工具",
+    "alternativesLink": "查看为什么用户会比较这些替代品"
+  },
+  "categoryPage": {
+    "eyebrow": "分类",
+    "guideTitle": "这个分类怎么选",
+    "guideIntro": "先看你的发布场景，再比较免费额度、输入支持、水印限制和商用条款。",
+    "toolsTitle": "{name}下的工具",
+    "faqTitle": "这个分类的常见问题"
+  },
+  "bestPage": {
+    "eyebrow": "精选榜单",
+    "rankingEyebrow": "排序依据",
+    "rankingTitle": "这个榜单如何排序",
+    "rankingIntro": "工具按实际适配度分组，不使用隐藏评分。排序会考虑上手难度、免费额度、水印限制、输出质量、商用条款和使用场景匹配度。",
+    "guideTitle": "先按工作流选，再按工具名比较",
+    "guideIntro": "适合短视频的工具不一定适合产品演示或数字人口播，所以先比较要完成的任务。",
+    "whyListed": "入选原因：{reason}",
+    "relatedTitle": "继续按工作流比较",
+    "relatedIntro": "如果预算、输入类型或发布渠道还没确定，可以继续看完整工具库或相邻榜单。",
+    "faqTitle": "关于这个榜单的常见问题"
+  },
+  "alternativesPage": {
+    "eyebrow": "替代品",
+    "title": "适合 AI 视频创作的 {name} 替代工具",
+    "intro": "按用户真实换工具的原因比较：价格、上手难度、短视频效果、数字人工作流、字幕或图片生成视频质量。",
+    "keepTitle": "这些情况继续用 {name}",
+    "switchTitle": "这些情况建议比较替代品",
+    "comparisonTitle": "替代工具快速比较",
+    "comparisonIntro": "换工作流前，先把 {name} 和相近工具放在一起比较。",
+    "faqTitle": "换工具前的常见问题",
+    "seoTitle": "{name} 替代工具按场景比较",
+    "seoDescription": "按价格、上手难度、短视频、数字人、图片生成视频工作流和发布需求比较 {name} 的替代工具。",
+    "reasonTitles": {
+      "cheaper": "更便宜的替代工具",
+      "easier": "更容易上手的替代工具",
+      "useCase": "按具体场景更合适的工具"
+    },
+    "reasonCopies": {
+      "cheaper": "当预算和水印限制更重要时，可以把 {name} 与低成本或有免费额度的工具一起比较。",
+      "easier": "如果 {name} 对快速创作来说太复杂，可以优先看更简单的工具。",
+      "useCase": "按短视频、数字人、字幕、产品演示或图片生成视频等具体场景选择替代品。"
+    }
+  },
+  "comparePage": {
+    "eyebrow": "对比",
+    "title": "{a} vs {b}：应该选哪个 AI 视频工具？",
+    "chooseIf": "这些情况可以选 {name}",
+    "tableEyebrow": "决策表",
+    "tableTitle": "比较会影响发布选择的关键信号",
+    "finalTitle": "最终建议",
+    "finalCopy": "如果{aReason}，优先选 {a}。如果{bReason}，优先选 {b}。",
+    "relatedTitle": "继续比较",
+    "toolProfile": "{name} 详情",
+    "alternativesFor": "{name} 替代品",
+    "bestFreeList": "免费 AI 视频生成工具榜单",
+    "faqTitle": "选择前的常见问题"
+  },
+  "comparisonTable": {
+    "signal": "比较项"
+  },
+  "about": {
+    "eyebrow": "关于",
+    "title": "内容标准",
+    "intro": "AI Video Stack 用真实工作流帮助用户比较 AI 视频工具，而不是只看模糊热度。",
+    "sections": {
+      "includeTitle": "我们收录什么",
+      "includeCopy": "我们关注能帮助完成 AI 视频生成、剪辑、数字人口播、字幕、配音、本地化、产品演示和短视频制作的工具。",
+      "compareTitle": "工具如何比较",
+      "compareCopy": "每个页面都会看价格模式、免费额度、水印、商用授权、输入类型、输出场景、质量适配度和上手难度。",
+      "updatesTitle": "资料如何更新",
+      "updatesCopy": "工具详情页会显示更新时间。套餐信息可能变化，正式发布前仍应核对工具官方条款。",
+      "sponsorTitle": "赞助位说明",
+      "sponsorCopy": "未来如果出现赞助位，会明确标注，方便用户区分内容比较和付费展示。",
+      "submitTitle": "提交工具供审核",
+      "submitCopy": "可以在提交页填写官网、主要工作流和推荐理由。页面会整理出审核所需的信息。"
+    },
+    "seoTitle": "关于 AI Video Stack 内容标准",
+    "seoDescription": "了解 AI Video Stack 如何收录、比较和更新 AI 视频工具信息。"
+  },
+  "guide": {
+    "eyebrow": "选择指南",
+    "cards": [
+      {
+        "title": "短视频创作",
+        "copy": "优先看是否支持快速提示词测试、简单导出和清楚的水印限制。"
+      },
+      {
+        "title": "广告和产品演示",
+        "copy": "重点比较商用条款、剪辑控制、品牌安全输出和可重复工作流。"
+      },
+      {
+        "title": "数字人口播",
+        "copy": "比较数字人质感、本地化能力、声音工作流，以及风格是否适合品牌。"
+      },
+      {
+        "title": "字幕和翻译",
+        "copy": "检查字幕准确率、导出格式、语言支持，以及处理已有视频的能力。"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "常见问题",
+    "heading": "常见问题",
+    "items": [
+      {
+        "question": "免费的 AI 视频工具能用于真实项目吗？",
+        "answer": "免费计划适合测试质量和工作流，但发布前需要确认水印、导出时长和商用条款。"
+      },
+      {
+        "question": "哪个 AI 视频工具更适合新手？",
+        "answer": "Pika、Haiper、Hailuo AI 这类提示词优先的工具通常比复杂制作套件更适合作为起点。"
+      },
+      {
+        "question": "AI 生成的视频可以商用吗？",
+        "answer": "商用取决于每个工具当前的套餐条款，品牌或客户项目发布前需要核对官方说明。"
+      },
+      {
+        "question": "选择工具前应该比较什么？",
+        "answer": "重点比较输入类型、输出质量、价格、免费额度、水印、商用授权，以及工具是否适合你的真实工作流。"
+      }
+    ]
+  },
+  "catalog": {
+    "categories": {
+      "ai-video-generators": {
+        "name": "AI 视频生成工具",
+        "summary": "面向创作者、市场团队和内容团队的文本生成视频、图片生成视频和提示词视频工具。",
+        "tags": ["文本生成视频", "图片生成视频", "提示词视频"]
+      },
+      "ai-video-editors": {
+        "name": "AI 视频剪辑工具",
+        "summary": "用于视频剪辑、清理、二次创作和后期处理的 AI 辅助工具。",
+        "tags": ["剪辑", "二次创作", "后期处理"]
+      },
+      "ai-avatar-video-tools": {
+        "name": "AI 数字人工具",
+        "summary": "适合培训、销售、讲解和商业内容的数字人、口播和本地化视频工具。",
+        "tags": ["数字人", "口播", "本地化"]
+      },
+      "ai-subtitle-tools": {
+        "name": "AI 字幕工具",
+        "summary": "帮助视频添加字幕、转写和翻译，让内容更容易发布和本地化。",
+        "tags": ["字幕", "翻译", "转写"]
+      },
+      "ai-social-video-tools": {
+        "name": "AI 短视频工具",
+        "summary": "用于短视频、社交发布、二次剪辑、口播视频和快速内容测试的工具。",
+        "tags": ["短视频", "TikTok", "YouTube Shorts"]
+      }
+    },
+    "collections": {
+      "free-ai-video-generators": {
+        "title": "适合创作者的免费 AI 视频生成工具",
+        "summary": "适合在付费前测试 AI 视频质量、水印表现和提示词工作流的起点清单。",
+        "criteria": ["有免费访问或免费计划", "适合输出短视频片段", "输入工作流清楚", "水印和导出限制容易比较"]
+      },
+      "ai-video-tools-for-youtube": {
+        "title": "适合 YouTube 的 AI 视频工具",
+        "summary": "面向 Shorts、长视频二次创作、字幕、口播视频和频道素材制作的工具。",
+        "criteria": ["适合 YouTube 或 Shorts", "支持剪辑或切片", "能帮助字幕或二次创作", "创作者工作流清楚"]
+      },
+      "ai-video-tools-for-product-demo": {
+        "title": "适合产品演示的 AI 视频工具",
+        "summary": "适合创业者、市场人员和产品团队制作演示、讲解和发布视频的工具。",
+        "criteria": ["适合解释产品", "支持录屏或口播视频", "支持可重复剪辑", "商用条款可核对"]
+      },
+      "ai-avatar-video-tools": {
+        "title": "AI 数字人口播工具榜单",
+        "summary": "适合培训、商业讲解、本地化和营销视频的数字人与口播工具。",
+        "criteria": ["数字人质感", "本地化支持", "商业使用场景", "商用套餐清楚"]
+      },
+      "ai-subtitle-dubbing-tools": {
+        "title": "AI 字幕和配音工具榜单",
+        "summary": "适合为更多受众制作字幕、配音、翻译和本地化视频内容的工具。",
+        "criteria": ["字幕准确率", "翻译工作流", "导出选项", "适合短视频或商业视频"]
+      }
+    }
+  },
+  "submit": {
+    "eyebrow": "提交工具",
+    "title": "提交你的 AI 视频工具",
+    "intro": "填写审核一个 AI 视频工具需要的关键信息。这个页面会生成提交清单，方便按本站统一内容标准比较。",
+    "toolName": "工具名称",
+    "toolNamePlaceholder": "请输入工具名称",
+    "website": "官网地址",
+    "websitePlaceholder": "https://example.com",
+    "workflow": "主要工作流",
+    "workflowPlaceholder": "请选择主要工作流",
+    "pricing": "价格或使用门槛",
+    "pricingPlaceholder": "免费计划、Freemium、付费计划或受限访问",
+    "reason": "为什么创作者需要比较它？",
+    "reasonPlaceholder": "说明它能帮助完成哪类真实视频工作流。",
+    "submitButton": "生成提交清单",
+    "confirmationTitle": "提交清单已生成",
+    "confirmationCopy": "请确认工具名称、官网、工作流、价格信息和推荐理由都足够清楚，再用于审核。",
+    "processTitle": "接下来怎么处理",
+    "processItems": {
+      "review": "先确认这个工具是否有足够公开的产品、价格和使用说明。",
+      "compare": "再按工作流、输入类型、水印和商用授权与已有工具比较。",
+      "publish": "只有当页面能讲清楚适合谁、什么时候该看替代品时，才适合收录。"
+    },
+    "lookForTitle": "我们关注什么",
+    "lookForItems": {
+      "workflow": "清楚的视频工作流和目标用户",
+      "pricing": "可见的价格或使用门槛",
+      "usage": "水印、商用授权或导出限制说明",
+      "evidence": "有足够公开信息，方便负责任地比较"
+    },
+    "workflowOptions": {
+      "generation": "AI 视频生成",
+      "editing": "AI 视频剪辑",
+      "avatar": "AI 数字人口播",
+      "subtitles": "字幕或配音",
+      "social": "短视频工作流"
+    },
+    "seoTitle": "推荐 AI 视频工具",
+    "seoDescription": "推荐一个 AI 视频工具，供 AI Video Stack 按统一内容标准审核。"
+  }
+}
